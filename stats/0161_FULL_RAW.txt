@@ -1,0 +1,667 @@
+QNAME	FLAG	CHROM	POSITION	SEQ_LENGTH
+Creating Polars Dataframe
+----- PROCESSING CHROMOSOME 1 -----
+Original read count for CHROM 1: 7427
+Read count after filtering out-of-bounds starts: 7427
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 5
+Number of contigs with < 1% coverage:  14
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 5 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 21.292%
+
+--- Per-Contig Coverage on CHROM 1 (for contigs >= 1% coverage) ---
+shape: (5, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000152l ┆ 2048 ┆ 13          ┆ 3666770     ┆ 1.472856         ┆ 260911       ┆ 4246124    │
+│ ptg000021l ┆ 2064 ┆ 2445        ┆ 181031789   ┆ 72.716256        ┆ 2656144      ┆ 183887291  │
+│ ptg000072l ┆ 2064 ┆ 1071        ┆ 5919677     ┆ 2.377796         ┆ 124994418    ┆ 143273380  │
+│ ptg000086l ┆ 2064 ┆ 935         ┆ 6484454     ┆ 2.604654         ┆ 143184612    ┆ 149672649  │
+│ ptg000029l ┆ 256  ┆ 69          ┆ 104123886   ┆ 41.824141        ┆ 144152807    ┆ 248956422  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 120.996%
+Adjusted assembly coverage (Total - Overlap): 99.704%
+
+----- PROCESSING CHROMOSOME 2 -----
+Original read count for CHROM 2: 424
+Read count after filtering out-of-bounds starts: 424
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  12
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 2 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000018l ┆ 2048 ┆ 381         ┆ 238763557   ┆ 98.583789        ┆ 10598        ┆ 242193529  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 98.584%
+Adjusted assembly coverage (Total - Overlap): 98.584%
+
+----- PROCESSING CHROMOSOME 3 -----
+Original read count for CHROM 3: 458
+Read count after filtering out-of-bounds starts: 458
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  5
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 3 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000032l ┆ 2064 ┆ 441         ┆ 197206835   ┆ 99.450959        ┆ 11075        ┆ 198295559  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 99.451%
+Adjusted assembly coverage (Total - Overlap): 99.451%
+
+----- PROCESSING CHROMOSOME 4 -----
+Original read count for CHROM 4: 688
+Read count after filtering out-of-bounds starts: 688
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  17
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 4 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000039l ┆ 2064 ┆ 373         ┆ 188189337   ┆ 98.935298        ┆ 10166        ┆ 190214555  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 98.935%
+Adjusted assembly coverage (Total - Overlap): 98.935%
+
+----- PROCESSING CHROMOSOME 5 -----
+Original read count for CHROM 5: 378
+Read count after filtering out-of-bounds starts: 378
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  23
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 5 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000043l ┆ 2048 ┆ 183         ┆ 177876577   ┆ 97.98297         ┆ 11580        ┆ 181538259  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 97.983%
+Adjusted assembly coverage (Total - Overlap): 97.983%
+
+----- PROCESSING CHROMOSOME 6 -----
+Original read count for CHROM 6: 319
+Read count after filtering out-of-bounds starts: 319
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 2
+Number of contigs with < 1% coverage:  10
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 2 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 20.731%
+
+--- Per-Contig Coverage on CHROM 6 (for contigs >= 1% coverage) ---
+shape: (2, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000059l ┆ 2064 ┆ 118         ┆ 94874029    ┆ 55.544586        ┆ 71232        ┆ 170748560  │
+│ ptg000049l ┆ 272  ┆ 90          ┆ 111054501   ┆ 65.017543        ┆ 58553924     ┆ 170806979  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 120.562%
+Adjusted assembly coverage (Total - Overlap): 99.831%
+
+----- PROCESSING CHROMOSOME 7 -----
+Original read count for CHROM 7: 411
+Read count after filtering out-of-bounds starts: 411
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  6
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 7 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000060l ┆ 2064 ┆ 380         ┆ 157877681   ┆ 99.078551        ┆ 10239        ┆ 159345973  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 99.079%
+Adjusted assembly coverage (Total - Overlap): 99.079%
+
+----- PROCESSING CHROMOSOME 8 -----
+Original read count for CHROM 8: 247
+Read count after filtering out-of-bounds starts: 247
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  3
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 8 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000031l ┆ 2064 ┆ 242         ┆ 143749826   ┆ 99.043115        ┆ 60001        ┆ 145138636  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 99.043%
+Adjusted assembly coverage (Total - Overlap): 99.043%
+
+----- PROCESSING CHROMOSOME 9 -----
+Original read count for CHROM 9: 1335
+Read count after filtering out-of-bounds starts: 1335
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 2
+Number of contigs with < 1% coverage:  13
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 2 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 2.612%
+
+--- Per-Contig Coverage on CHROM 9 (for contigs >= 1% coverage) ---
+shape: (2, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000015l ┆ 2048 ┆ 1238        ┆ 117491552   ┆ 84.895981        ┆ 10031        ┆ 138394717  │
+│ ptg000057l ┆ 16   ┆ 5           ┆ 13150293    ┆ 9.50202          ┆ 40379793     ┆ 68324757   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 94.398%
+Adjusted assembly coverage (Total - Overlap): 91.786%
+
+----- PROCESSING CHROMOSOME 10 -----
+Original read count for CHROM 10: 1062
+Read count after filtering out-of-bounds starts: 1062
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  14
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 10 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000023l ┆ 2048 ┆ 1014        ┆ 131789963   ┆ 98.499628        ┆ 10733        ┆ 133797422  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 98.5%
+Adjusted assembly coverage (Total - Overlap): 98.5%
+
+----- PROCESSING CHROMOSOME 11 -----
+Original read count for CHROM 11: 284
+Read count after filtering out-of-bounds starts: 284
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  4
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 11 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000028l ┆ 2048 ┆ 279         ┆ 133014300   ┆ 98.465931        ┆ 60001        ┆ 135086622  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 98.466%
+Adjusted assembly coverage (Total - Overlap): 98.466%
+
+----- PROCESSING CHROMOSOME 12 -----
+Original read count for CHROM 12: 646
+Read count after filtering out-of-bounds starts: 646
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  4
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 12 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000026l ┆ 2064 ┆ 595         ┆ 131922453   ┆ 98.984916        ┆ 10734        ┆ 133275309  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 98.985%
+Adjusted assembly coverage (Total - Overlap): 98.985%
+
+----- PROCESSING CHROMOSOME 13 -----
+Original read count for CHROM 13: 2431
+Read count after filtering out-of-bounds starts: 2431
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  9
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 13 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000022l ┆ 2048 ┆ 208         ┆ 126627196   ┆ 87.713632        ┆ 17444943     ┆ 144364328  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 87.714%
+Adjusted assembly coverage (Total - Overlap): 87.714%
+
+----- PROCESSING CHROMOSOME 14 -----
+Original read count for CHROM 14: 62
+Read count after filtering out-of-bounds starts: 62
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  1
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 14 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000040l ┆ 2064 ┆ 58          ┆ 87848840    ┆ 82.068188        ┆ 16096631     ┆ 107043718  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 82.068%
+Adjusted assembly coverage (Total - Overlap): 82.068%
+
+----- PROCESSING CHROMOSOME 15 -----
+Original read count for CHROM 15: 455
+Read count after filtering out-of-bounds starts: 455
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 3
+Number of contigs with < 1% coverage:  8
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 3 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 30.844%
+
+--- Per-Contig Coverage on CHROM 15 (for contigs >= 1% coverage) ---
+shape: (3, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000061l ┆ 2064 ┆ 154         ┆ 16720204    ┆ 16.393773        ┆ 17000137     ┆ 35094215   │
+│ ptg000037l ┆ 2048 ┆ 231         ┆ 26893048    ┆ 26.368011        ┆ 17009501     ┆ 45848653   │
+│ ptg000033l ┆ 2048 ┆ 52          ┆ 72009543    ┆ 70.60369         ┆ 29928478     ┆ 101991189  │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 113.365%
+Adjusted assembly coverage (Total - Overlap): 82.522%
+
+----- PROCESSING CHROMOSOME 16 -----
+Original read count for CHROM 16: 2573
+Read count after filtering out-of-bounds starts: 2573
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 4
+Number of contigs with < 1% coverage:  21
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 4 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 17.781%
+
+--- Per-Contig Coverage on CHROM 16 (for contigs >= 1% coverage) ---
+shape: (4, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000063l ┆ 2048 ┆ 34          ┆ 34263661    ┆ 37.928148        ┆ 10601        ┆ 34275872   │
+│ ptg000082l ┆ 2048 ┆ 2           ┆ 1835656     ┆ 2.031979         ┆ 21397676     ┆ 23814306   │
+│ ptg000046l ┆ 2064 ┆ 1624        ┆ 56989068    ┆ 63.084029        ┆ 23473806     ┆ 90338345   │
+│ ptg000041l ┆ 2064 ┆ 682         ┆ 10164310    ┆ 11.251379        ┆ 32286067     ┆ 46406798   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 114.296%
+Adjusted assembly coverage (Total - Overlap): 96.515%
+
+----- PROCESSING CHROMOSOME 17 -----
+Original read count for CHROM 17: 213
+Read count after filtering out-of-bounds starts: 213
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 2
+Number of contigs with < 1% coverage:  7
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 2 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 16.595%
+
+--- Per-Contig Coverage on CHROM 17 (for contigs >= 1% coverage) ---
+shape: (2, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000050l ┆ 2064 ┆ 95          ┆ 40402863    ┆ 48.52763         ┆ 113347       ┆ 40567881   │
+│ ptg000030l ┆ 2064 ┆ 79          ┆ 56390861    ┆ 67.730716        ┆ 23356908     ┆ 83257441   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 116.258%
+Adjusted assembly coverage (Total - Overlap): 99.663%
+
+----- PROCESSING CHROMOSOME 18 -----
+Original read count for CHROM 18: 1312
+Read count after filtering out-of-bounds starts: 1312
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  5
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 18 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000034l ┆ 2048 ┆ 1306        ┆ 80361864    ┆ 99.98579         ┆ 10462        ┆ 80373285   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 99.986%
+Adjusted assembly coverage (Total - Overlap): 99.986%
+
+----- PROCESSING CHROMOSOME 19 -----
+Original read count for CHROM 19: 114
+Read count after filtering out-of-bounds starts: 114
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  4
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 19 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000036l ┆ 2048 ┆ 101         ┆ 58443186    ┆ 99.702427        ┆ 172464       ┆ 58617616   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 99.702%
+Adjusted assembly coverage (Total - Overlap): 99.702%
+
+----- PROCESSING CHROMOSOME 20 -----
+Original read count for CHROM 20: 825
+Read count after filtering out-of-bounds starts: 825
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 1
+Number of contigs with < 1% coverage:  9
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 1 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 0.0%
+
+--- Per-Contig Coverage on CHROM 20 (for contigs >= 1% coverage) ---
+shape: (1, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000038l ┆ 2048 ┆ 580         ┆ 62776317    ┆ 97.411946        ┆ 60001        ┆ 64444167   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 97.412%
+Adjusted assembly coverage (Total - Overlap): 97.412%
+
+----- PROCESSING CHROMOSOME 21 -----
+Original read count for CHROM 21: 397
+Read count after filtering out-of-bounds starts: 397
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 6
+Number of contigs with < 1% coverage:  9
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 6 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 24.692%
+
+--- Per-Contig Coverage on CHROM 21 (for contigs >= 1% coverage) ---
+shape: (6, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000022l ┆ 2064 ┆ 37          ┆ 1675712     ┆ 3.587482         ┆ 5216451      ┆ 10815385   │
+│ ptg000042l ┆ 2064 ┆ 53          ┆ 10476808    ┆ 22.429484        ┆ 5216451      ┆ 21839955   │
+│ ptg000061l ┆ 272  ┆ 45          ┆ 695392      ┆ 1.488744         ┆ 5499013      ┆ 10815225   │
+│ ptg000040l ┆ 2064 ┆ 60          ┆ 512593      ┆ 1.097395         ┆ 8231498      ┆ 10814694   │
+│ ptg000047l ┆ 256  ┆ 62          ┆ 533880      ┆ 1.142968         ┆ 8385091      ┆ 10814521   │
+│ ptg000070l ┆ 2064 ┆ 49          ┆ 33735549    ┆ 72.223424        ┆ 12967482     ┆ 46709983   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 101.969%
+Adjusted assembly coverage (Total - Overlap): 77.277%
+
+----- PROCESSING CHROMOSOME 22 -----
+Original read count for CHROM 22: 205
+Read count after filtering out-of-bounds starts: 205
+
+--- Contig Summary Statistics ---
+Number of contigs with >= 1% coverage: 2
+Number of contigs with < 1% coverage:  9
+
+--- Filtering for contigs with >= 1% coverage ---
+Found 2 contigs meeting the threshold.
+
+--- Non-Redundant Overlap Analysis ---
+Total % CHROM Overlap (non-redundant): 2.612%
+
+--- Per-Contig Coverage on CHROM 22 (for contigs >= 1% coverage) ---
+shape: (2, 7)
+┌────────────┬──────┬─────────────┬─────────────┬──────────────────┬──────────────┬────────────┐
+│ QNAME      ┆ FLAG ┆ coord_count ┆ bp_coverage ┆ % CHROM Coverage ┆ Contig Start ┆ Contig End │
+│ ---        ┆ ---  ┆ ---         ┆ ---         ┆ ---              ┆ ---          ┆ ---        │
+│ str        ┆ i64  ┆ u32         ┆ i64         ┆ f64              ┆ i64          ┆ i64        │
+╞════════════╪══════╪═════════════╪═════════════╪══════════════════╪══════════════╪════════════╡
+│ ptg000040l ┆ 2048 ┆ 19          ┆ 1482129     ┆ 2.916516         ┆ 10577744     ┆ 15934006   │
+│ ptg000047l ┆ 2064 ┆ 70          ┆ 36183945    ┆ 71.202353        ┆ 10629819     ┆ 50818468   │
+└────────────┴──────┴─────────────┴─────────────┴──────────────────┴──────────────┴────────────┘
+
+Total (potentially redundant) assembly coverage from significant contigs: 74.119%
+Adjusted assembly coverage (Total - Overlap): 71.507%
+
+==========================================================
+CALCULATING TRUE NON-REDUNDANT GENOMIC COVERAGE (FROM ALL READS)
+==========================================================
+True Non-Redundant Coverage on Chromosome 1: 99.794%
+True Non-Redundant Coverage on Chromosome 2: 98.584%
+True Non-Redundant Coverage on Chromosome 3: 99.451%
+True Non-Redundant Coverage on Chromosome 4: 99.28%
+True Non-Redundant Coverage on Chromosome 5: 98.194%
+True Non-Redundant Coverage on Chromosome 6: 99.831%
+True Non-Redundant Coverage on Chromosome 7: 99.079%
+True Non-Redundant Coverage on Chromosome 8: 99.045%
+True Non-Redundant Coverage on Chromosome 9: 91.786%
+True Non-Redundant Coverage on Chromosome 10: 98.508%
+True Non-Redundant Coverage on Chromosome 11: 98.466%
+True Non-Redundant Coverage on Chromosome 12: 98.985%
+True Non-Redundant Coverage on Chromosome 13: 88.69%
+True Non-Redundant Coverage on Chromosome 14: 82.068%
+True Non-Redundant Coverage on Chromosome 15: 82.524%
+True Non-Redundant Coverage on Chromosome 16: 96.515%
+True Non-Redundant Coverage on Chromosome 17: 99.663%
+True Non-Redundant Coverage on Chromosome 18: 99.986%
+True Non-Redundant Coverage on Chromosome 19: 99.895%
+True Non-Redundant Coverage on Chromosome 20: 97.478%
+True Non-Redundant Coverage on Chromosome 21: 77.608%
+True Non-Redundant Coverage on Chromosome 22: 71.738%
+
+==========================================================
+FINAL SUMMARY OF EFFECTIVE CONTIGS (>= 1% COVERAGE)
+==========================================================
+Chromosome 1: 5 Effective Contigs out of 19 total contigs
+Chromosome 2: 1 Effective Contigs out of 13 total contigs
+Chromosome 3: 1 Effective Contigs out of 6 total contigs
+Chromosome 4: 1 Effective Contigs out of 18 total contigs
+Chromosome 5: 1 Effective Contigs out of 24 total contigs
+Chromosome 6: 2 Effective Contigs out of 12 total contigs
+Chromosome 7: 1 Effective Contigs out of 7 total contigs
+Chromosome 8: 1 Effective Contigs out of 4 total contigs
+Chromosome 9: 2 Effective Contigs out of 15 total contigs
+Chromosome 10: 1 Effective Contigs out of 15 total contigs
+Chromosome 11: 1 Effective Contigs out of 5 total contigs
+Chromosome 12: 1 Effective Contigs out of 5 total contigs
+Chromosome 13: 1 Effective Contigs out of 10 total contigs
+Chromosome 14: 1 Effective Contigs out of 2 total contigs
+Chromosome 15: 3 Effective Contigs out of 11 total contigs
+Chromosome 16: 4 Effective Contigs out of 25 total contigs
+Chromosome 17: 2 Effective Contigs out of 9 total contigs
+Chromosome 18: 1 Effective Contigs out of 6 total contigs
+Chromosome 19: 1 Effective Contigs out of 5 total contigs
+Chromosome 20: 1 Effective Contigs out of 10 total contigs
+Chromosome 21: 6 Effective Contigs out of 15 total contigs
+Chromosome 22: 2 Effective Contigs out of 11 total contigs
+---
+Total: 40 Effective Contigs out of 247 total contigs.
